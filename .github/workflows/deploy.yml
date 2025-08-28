@@ -4,9 +4,9 @@ on:
 
 env:
   REGION:   us-east-1
-  BUCKET:   cdemo-8800-artifacts-717343
-  APP_NAME: cdemo-8800-app
-  DG_NAME:  cdemo-8800-dg
+  BUCKET:   cdemo-1669-artifacts-3d326c
+  APP_NAME: cdemo-1669-app
+  DG_NAME:  cdemo-1669-dg
 
 jobs:
   deploy:
